@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #0a0e27;
+    color: #ffffff;
+    font-family: 'Courier New', monospace;
+    height: 100vh;
+    align-items: center;
+}
+
+pre {
+    width: 50%;
+    min-width: 8rem;
+    height: 100%;
+    white-space: pre;
+    word-wrap: normal;
+    font-size: 12px;
+    line-height: 1.2;
+}
